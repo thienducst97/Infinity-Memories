@@ -1,0 +1,72 @@
+# ==========================================
+# Infinity Memories — Git Ignore Rules
+# ==========================================
+
+# Secrets & Environment (keep only *.example templates)
+.env
+.env.*
+!.env.example
+deploy/*.env
+deploy/*.env.*
+!deploy/*.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Local Databases & Runtime Data
+data/
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Compiled Binaries & Build Outputs
+/bin/
+*.exe
+*.exe~
+*-linux-amd64
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+*.prof
+coverage/
+coverage.out
+
+# Embedded Frontend Build (keep .gitkeep so `go:embed all:dist` works on fresh clone)
+backend/web/dist/*
+!backend/web/dist/.gitkeep
+
+# Frontend Dependencies & Caches
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+.vite/
+.cache/
+
+# Logs & Temp Backups
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*~
+*.bak
+*.tmp
+*.swp
+
+# OS, Editor & Local AI Agent Files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.sublime-*
+.cursor/
+.claude/
+.gemini/
+CLAUDE.md
+*.ps1
